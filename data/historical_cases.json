@@ -1,0 +1,30 @@
+[
+  {
+    "case_id": "case_8271",
+    "summary": "Applicant's payslip income (Rs 70,000) did not match bank credits (Rs 45,000). Escalated to manual review, eventually resolved as a change-of-employer gap."
+  },
+  {
+    "case_id": "case_5560",
+    "summary": "Home loan applicant missing property valuation certificate at submission. Application marked incomplete, resubmitted with correct documents two weeks later."
+  },
+  {
+    "case_id": "case_3392",
+    "summary": "Clean approval case: salaried applicant, all KYC and income documents matched, home loan approved within policy limits."
+  },
+  {
+    "case_id": "case_4410",
+    "summary": "Vehicle loan applicant's KYC name (Rohan Verma) did not match the vehicle quotation name (Rohan V. Sharma). Flagged as identity mismatch and escalated."
+  },
+  {
+    "case_id": "case_6021",
+    "summary": "Gold loan applicant submitted a valuation certificate with visible Photoshop metadata in EXIF tags. Flagged as questionable quality and escalated."
+  },
+  {
+    "case_id": "case_7115",
+    "summary": "Personal loan applicant had all mandatory documents but low overall trust score due to blurry scans and low policy similarity. System could not conclude and escalated."
+  },
+  {
+    "case_id": "case_9902",
+    "summary": "Business loan applicant supplied GST returns for only two of the required four quarters. System requested the missing quarters before proceeding."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "clause_id": "RBI-FPC-5.2",
+    "text": "RBI Fair Practices Code, Clause 5.2: Lenders must verify applicant income through at least two independent sources before extending a personal or home loan."
+  },
+  {
+    "clause_id": "RBI-FPC-6.1",
+    "text": "RBI Fair Practices Code, Clause 6.1: Any discrepancy between declared income and bank statement credits exceeding 10% must be flagged for manual review before approval."
+  },
+  {
+    "clause_id": "INTERNAL-KYC-1.1",
+    "text": "Internal Policy 1.1: All applicants must submit valid KYC documents (Aadhaar/PAN) matching the name on the loan application."
+  },
+  {
+    "clause_id": "INTERNAL-HOMELOAN-3.4",
+    "text": "Home Loan Policy 3.4: Property valuation documents must be dated within the last 6 months and issued by an empanelled valuer."
+  },
+  {
+    "clause_id": "INTERNAL-VEHICLE-2.1",
+    "text": "Vehicle Loan Policy 2.1: A vehicle quotation from an authorised dealer is mandatory and must state the on-road price, model, and dealer GSTIN."
+  },
+  {
+    "clause_id": "INTERNAL-GOLD-1.3",
+    "text": "Gold Loan Policy 1.3: Gold valuation certificates must be issued by a bank-empanelled assayer within 15 days of the loan application."
+  },
+  {
+    "clause_id": "INTERNAL-BUSINESS-4.2",
+    "text": "Business Loan Policy 4.2: GST returns for the preceding four quarters and a valid business registration certificate are mandatory for all business loan applications."
+  },
+  {
+    "clause_id": "RBI-FPC-7.4",
+    "text": "RBI Fair Practices Code, Clause 7.4: Where document integrity cannot be verified (suspected tampering or low image quality), the case must be escalated to a human officer rather than auto-processed."
+  },
+  {
+    "clause_id": "INTERNAL-IDENTITY-2.2",
+    "text": "Internal Policy 2.2: A name similarity below 90% between KYC documents and other submitted documents constitutes a possible identity mismatch requiring manual verification."
+  },
+  {
+    "clause_id": "INTERNAL-INCOMPLETE-1.5",
+    "text": "Internal Policy 1.5: Applications missing any mandatory document category for the selected loan type must not proceed to trust scoring until the applicant is asked to supply the missing document."
+  }
+]

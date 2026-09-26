@@ -1,0 +1,25 @@
+# --- UI ---
+streamlit>=1.35
+
+# --- ingestion & extraction ---
+pymupdf>=1.24          # PDF text-layer + rendering (imported as `fitz`)
+pytesseract>=0.3.10     # OCR wrapper (needs the tesseract-ocr system binary too, see README)
+pillow>=10.0
+python-docx>=1.1
+
+# --- integrity / tamper detection ---
+opencv-python-headless>=4.9
+numpy>=1.26
+
+# --- cross-checking ---
+rapidfuzz>=3.9
+
+# --- LLM-constrained extraction & explanation ---
+pydantic>=2.7
+google-genai>=1.0        # current SDK — google-generativeai is deprecated
+python-dotenv>=1.0
+python-dateutil>=2.9
+
+# --- semantic retrieval ---
+chromadb>=0.5
+sentence-transformers>=3.0

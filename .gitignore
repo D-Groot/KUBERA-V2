@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+kubera.db
+chroma_store/
+*.egg-info/
+.DS_Store
